@@ -1,0 +1,8 @@
+import matplotlib.pyplot as plt
+import pandas as pd 
+
+labels=['java','python','ml','c++']
+sizes=[15,20,40,25]
+plt.title('pie chart')
+plt.pie(sizes,labels=labels)
+plt.show()

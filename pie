@@ -1,0 +1,31 @@
+'''What is pyplot?
+pyplot is a module in Matplotlib that provides functions to create and control plots easily.'''
+
+import matplotlib.pyplot as plt
+import pandas as pd
+import numpy as np
+
+# Creating data
+data = {
+    "Book_Name": ["Python Basics", "Data Science", "Web Development", "AI Fundamentals", "Machine Learning"],
+    "Pages": [120, 250, 180, 300, 400],
+    "Price": [240, 500, 360, 600, 800]   # Assume price = 2 × pages
+}
+
+mydf1 = pd.DataFrame(data)
+print(mydf1)
+'''Create a line plot using 'Pages' column as X-axis values
+and 'Price' column as Y-axis values from the dataframe 'df'''
+
+
+plt.pie(mydf1['Pages'],mydf1['Price'])
+
+#scatter gives graph with dots
+# plt.scatter(mydf1['Pages'],labels=['1,2,3,4,5'])
+#name given to the x-axis
+plt.xlabel('no of pages')
+#name given to the y-axis
+plt.ylabel('price')
+plt.title('pages and prices')
+plt.show()
+ 

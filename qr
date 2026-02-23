@@ -1,0 +1,7 @@
+import pyqrcode#used to create qr code
+#pypng used for saving images
+
+data='https://www.youtube.com/'
+qr=pyqrcode.create(data)
+qr.png("my_qrcode.png", scale=6)
+print('qr code generated')
